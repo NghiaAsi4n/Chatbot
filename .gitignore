@@ -1,0 +1,17 @@
+# System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.log
+
+# Uploads and cache
+/uploads/
+cache/
+tmp/
+
+# Composer
+/vendor/
